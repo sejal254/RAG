@@ -17,6 +17,7 @@ build/
 # Data & indexes
 data/*.faiss
 data/*.pkl
+data/faiss_index/
 data/uploads/
 !data/.gitkeep
 
